@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Loading...</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: #ffda46;
+            font-family: Arial, sans-serif;
+            color: #15151c;
+        }
+
+        .loader {
+            width: 45px;
+            height: 45px;
+            border: 5px solid #ffffff;
+            border-top: 5px solid #4957ed;
+            border-radius: 50%;
+            animation: spin 0.7s linear infinite;
+        }
+
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        p {
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="loader"></div>
+    <p>Loading...</p>
+
+    <script>
+        const websiteURL = "https://script.google.com/macros/s/AKfycbzym0psm-zMntIlj3EW8z7wNtbXSimRj3qSDTnQeH3mnCUu4BckTG9OdvvjeOY2ytXxcQ/exec";
+
+        window.location.replace(websiteURL);
+    </script>
+
+</body>
+</html>
